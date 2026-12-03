@@ -14,6 +14,10 @@ I test software for a living and I'm building toward test automation and applica
 
 Python · pytest · Postman · API testing · Git
 
+### 🎯 Goal
+
+Become a QA Automation Engineer with strong security testing skills.
+
 ### 📫 Connect
 
 LinkedIn: (add later)
